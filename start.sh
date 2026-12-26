@@ -66,6 +66,6 @@ if [ ! -d "node_modules" ]; then
   fi
 fi
 
-# Start opencode with the gym-ai-trainer agent
+# Start opencode (default_agent in opencode.json selects gym-ai-trainer)
 echo -e "${GREEN}Starting Gym AI Trainer...${NC}"
-exec opencode --agent gym-ai-trainer
+exec opencode
