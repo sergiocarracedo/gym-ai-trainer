@@ -2,6 +2,8 @@
 
 An AI-powered personal gym trainer that analyzes your workout history from [Hevy](https://hevy.com) and provides personalized training recommendations.
 
+> **Version compatibility:** The [`v1` tag](https://github.com/sergiocarracedo/gym-ai-trainer/tree/v1) is for OpenCode v1. The `main` branch targets OpenCode v2.
+
 ## Features
 
 - **Personalized Profile**: Stores your physical background, training experience, injuries, and preferences
