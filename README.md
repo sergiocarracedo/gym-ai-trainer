@@ -165,6 +165,10 @@ To skip hooks (not recommended):
 git commit --no-verify -m "message"
 ```
 
+## Contributors
+
+- [maticrivo](https://github.com/maticrivo) — OpenCode v2 plugin and config migration
+
 ## License
 
 MIT
